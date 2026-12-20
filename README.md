@@ -1,5 +1,7 @@
 # cuda-kernels-from-scratch
 
+[![build](https://github.com/jdkamp/cuda-kernels-from-scratch/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/jdkamp/cuda-kernels-from-scratch/actions/workflows/build.yml)
+
 While learning GPU programming I implemented the core parallel patterns in CUDA from scratch, testing them and measuring how fast they run. Each file takes one pattern from a basic kernel through optimizations, such as shared memory, thread coarsening and warp-level primitives, and checks and times every stage. 
 
 ## Kernels
